@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --color-gold: #D4AF37;
+  --color-gold-light: rgba(212, 175, 55, 0.15);
+  --color-gold-glow: rgba(212, 175, 55, 0.35);
+  --color-royal-dark: #0A0A0B;
+  --color-card-dark: #121214;
+}
+
+/* Styles for the Card Fan Carousel */
+.fan-layout {
+  height: 38rem;
+  perspective: 1200px;
+}
+
+.fan-card {
+  position: absolute;
+  width: 19rem;
+  height: 27rem;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  transform-origin: center bottom;
+  background-color: #121214; /* Deep premium grey card-dark */
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.fan-card:hover {
+  box-shadow: 0 16px 45px rgba(212, 175, 55, 0.25); /* Gold hover glow */
+  border-color: #D4AF37;
+}
+
+@media (max-width: 1024px) {
+  .fan-layout {
+    height: 34rem;
+  }
+  .fan-card {
+    width: 16rem;
+    height: 22rem;
+    border-radius: 1.25rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .fan-layout {
+    height: 28rem;
+  }
+  .fan-card {
+    width: 13rem;
+    height: 18rem;
+    border-radius: 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .fan-layout {
+    height: 26rem;
+  }
+  .fan-card {
+    width: 11rem;
+    height: 15rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .fan-layout {
+    height: 22rem;
+  }
+  .fan-card {
+    width: 9rem;
+    height: 12.5rem;
+  }
+}
+

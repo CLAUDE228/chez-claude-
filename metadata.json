@@ -1,0 +1,6 @@
+{
+  "name": "L'Ardoise - Daily Menu",
+  "description": "Une landing page gourmande avec un menu du jour interactif pour commander et payer vos repas favoris en un clic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
